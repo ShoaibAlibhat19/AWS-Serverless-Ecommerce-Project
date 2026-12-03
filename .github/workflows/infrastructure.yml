@@ -11,6 +11,8 @@ env:
   TF_VAR_project_name: ${{ vars.PROJECT_NAME }}
   TF_VAR_environment: ${{ vars.ENVIRONMENT }}
   TF_VAR_alert_email: ${{ secrets.ALERT_EMAIL }}
+  TF_VAR_hosted_zone_name: ${{ vars.HOSTED_ZONE_NAME }}
+  TF_VAR_domain_name: ${{ vars.DOMAIN_NAME }}
 
 concurrency:
   group: terraform-application
