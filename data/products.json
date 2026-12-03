@@ -1,0 +1,110 @@
+[
+  {
+    "product_id": "P101",
+    "name": "Midnight Black Hoodie",
+    "category": "Fashion",
+    "description": "Premium black hoodie with a minimalist design and soft cotton fabric.",
+    "price": 1499,
+    "stock": 50,
+    "image_url": "/images/hoodie.jpg"
+  },
+  {
+    "product_id": "P102",
+    "name": "Classic Black T-Shirt",
+    "category": "Fashion",
+    "description": "Timeless black cotton t-shirt designed for everyday comfort.",
+    "price": 799,
+    "stock": 100,
+    "image_url": "/images/tshirt.jpg"
+  },
+  {
+    "product_id": "P103",
+    "name": "Onyx Black Sneakers",
+    "category": "Footwear",
+    "description": "All-black sneakers combining contemporary design and everyday comfort.",
+    "price": 2999,
+    "stock": 40,
+    "image_url": "/images/sneakers.jpg"
+  },
+  {
+    "product_id": "P104",
+    "name": "Black Wireless Headphones",
+    "category": "Electronics",
+    "description": "Matte black wireless headphones with immersive sound.",
+    "price": 3499,
+    "stock": 30,
+    "image_url": "/images/headphones.jpg"
+  },
+  {
+    "product_id": "P105",
+    "name": "Stealth Mechanical Keyboard",
+    "category": "Electronics",
+    "description": "Minimalist black mechanical keyboard with responsive keys.",
+    "price": 4999,
+    "stock": 25,
+    "image_url": "/images/keyboard.jpg"
+  },
+  {
+    "product_id": "P106",
+    "name": "Matte Black Watch",
+    "category": "Accessories",
+    "description": "Elegant monochrome wristwatch with a matte black finish.",
+    "price": 2499,
+    "stock": 35,
+    "image_url": "/images/watch.jpg"
+  },
+  {
+    "product_id": "P107",
+    "name": "Midnight Sunglasses",
+    "category": "Accessories",
+    "description": "Classic black sunglasses with a modern minimalist frame.",
+    "price": 999,
+    "stock": 60,
+    "image_url": "/images/sunglasses.jpg"
+  },
+  {
+    "product_id": "P108",
+    "name": "Black Leather Wallet",
+    "category": "Accessories",
+    "description": "Slim black leather wallet with multiple card compartments.",
+    "price": 899,
+    "stock": 50,
+    "image_url": "/images/wallet.jpg"
+  },
+  {
+    "product_id": "P109",
+    "name": "Matte Black Water Bottle",
+    "category": "Lifestyle",
+    "description": "Reusable stainless steel water bottle with a matte black exterior.",
+    "price": 699,
+    "stock": 80,
+    "image_url": "/images/bottle.jpg"
+  },
+  {
+    "product_id": "P110",
+    "name": "Black Ceramic Coffee Mug",
+    "category": "Lifestyle",
+    "description": "Minimalist black ceramic mug for everyday coffee and tea.",
+    "price": 499,
+    "stock": 100,
+    "image_url": "/images/mug.jpg"
+  },
+  {
+    "product_id": "P111",
+    "name": "Noir Desk Lamp",
+    "category": "Home & Decor",
+    "description": "Contemporary black desk lamp with a clean and elegant design.",
+    "price": 1899,
+    "stock": 25,
+    "image_url": "/images/lamp.jpg"
+  },
+  {
+    "product_id": "P112",
+    "name": "Stealth Black Backpack",
+    "category": "Fashion",
+    "description": "Minimalist black backpack with spacious storage compartments.",
+    "price": 1999,
+    "stock": 45,
+    "image_url": "/images/backpack.jpg"
+  }
+]
