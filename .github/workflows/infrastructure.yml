@@ -6,6 +6,12 @@ on:
 permissions:
   contents: read
 
+env:
+  TF_VAR_aws_region: ${{ vars.AWS_REGION }}
+  TF_VAR_project_name: ${{ vars.PROJECT_NAME }}
+  TF_VAR_environment: ${{ vars.ENVIRONMENT }}
+  TF_VAR_alert_email: ${{ secrets.ALERT_EMAIL }}
+
 concurrency:
   group: terraform-application
   cancel-in-progress: false
