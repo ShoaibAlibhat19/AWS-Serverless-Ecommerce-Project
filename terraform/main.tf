@@ -90,8 +90,8 @@ module "s3" {
 module "acm" {
   source = "./modules/acm"
 
-  hosted_zone_name = "127854692984.realhandsonlabs.net"
-  domain_name      = "blackstore.127854692984.realhandsonlabs.net"
+  hosted_zone_name = var.hosted_zone_name
+  domain_name = var.domain_name
 }
 
 # WAF Module
@@ -122,7 +122,7 @@ module "cloudfront" {
 module "route53" {
   source = "./modules/route53"
 
-  hosted_zone_name          = "127854692984.realhandsonlabs.net"
+  hosted_zone_name          = var.hosted_zone_name
   domain_name               = module.acm.domain_name
   cloudfront_domain_name    = module.cloudfront.domain_name
   cloudfront_hosted_zone_id  = module.cloudfront.hosted_zone_id
